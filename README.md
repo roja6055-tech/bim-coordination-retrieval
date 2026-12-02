@@ -45,4 +45,4 @@ Code: MIT. Data: CC BY 4.0. See `LICENSE` and `LICENSE-DATA`.
 
 ## Citation
 
-See `CITATION.cff`. Add the Zenodo DOI here after the first release.
+See `CITATION.cff`. 
